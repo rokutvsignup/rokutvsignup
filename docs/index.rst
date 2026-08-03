@@ -8,7 +8,7 @@ Roku TV sign up allows users to create a Roku account that is required to activa
    :width: 200px
    :align: center
    :target: https://howtosignup.live/
-   :alt: Sign up Now Button
+   :alt: Sign up Button
 
 
 This guide explains the complete Roku TV sign up process, account requirements, and solutions for common signup issues.
