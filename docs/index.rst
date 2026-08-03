@@ -4,11 +4,11 @@ How to Sign Up for Roku TV?
 
 Roku TV sign up allows users to create a Roku account that is required to activate Roku devices, manage streaming channels, and access personalized entertainment features. Creating a Roku account is free and helps users connect their Roku TV with various streaming services.
 
-.. image:: https://img.shields.io/badge/Signup%20Now-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
+.. image:: https://img.shields.io/badge/Sign%20Up-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
    :width: 200px
    :align: center
    :target: https://howtosignup.live/
-   :alt: Sign up Button
+   :alt: Sign up Now Button
 
 
 This guide explains the complete Roku TV sign up process, account requirements, and solutions for common signup issues.
